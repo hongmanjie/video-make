@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "switchPreset": "stack-cover-up-v1",
+  "switchDurationMs": 760,
+  "openingPreset": "evidence-rise-v1",
+  "openingDurationMs": 560,
+  "switchMaxShotFraction": 0.24,
+  "openingMaxShotFraction": 0.32,
+  "imageReentryWindowMs": 12000
+}

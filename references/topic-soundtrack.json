@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "asset": "references/music/topic-bgm-60s.wav",
+  "durationMs": 60000,
+  "ratio": 0.4,
+  "openingClickSource": "references/sounds/opening-click-7697866713417026367.wav",
+  "openingClickGain": 1.0,
+  "peakCeiling": 0.97,
+  "finalFadeMs": 150,
+  "musicSha256": "9360589f1ddf394e03798cb82cb3859a4ccd5b219be46f80741ac136fc565927",
+  "selection": "First 60 seconds of user-provided 抖音视频.mp4; repeat that complete minute.",
+  "rhythmAsset": "src/topic-bgm-rhythm.json",
+  "waveSpeed": 1.2,
+  "openingClickProvenance": "references/sounds/opening-click-7697866713417026367.source.json"
+}

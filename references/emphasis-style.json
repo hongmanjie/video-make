@@ -1,0 +1,10 @@
+{
+  "version": "windows-blue-v1",
+  "highlightColor": "#236FEA",
+  "highlightOpacity": 0.25,
+  "underlineGapRatio": 0.12,
+  "underlineMinGapPx": 2,
+  "underlineStrokeRatio": 0.06,
+  "underlineMinStrokePx": 2,
+  "underlineMaxStrokePx": 4
+}

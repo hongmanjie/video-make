@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "defaultBackgroundId": "deep-blue-gray",
+  "policy": "原创代码绘制背景库。同一期内固定，跨期轮换；背景不得承载新闻信息、品牌或证据内容；不得复制参考账号的绿色数学纹理。",
+  "variants": [
+    {
+      "id": "deep-blue-gray",
+      "label": "深蓝灰技术编辑（默认）",
+      "pattern": "grid",
+      "base": "radial-gradient(circle at 82% 10%, rgba(102,82,190,.22), transparent 30%), radial-gradient(circle at 10% 70%, rgba(32,91,146,.18), transparent 36%), linear-gradient(155deg, #111827 0%, #080B15 56%, #101523 100%)",
+      "titleLine1Gradient": "linear-gradient(100deg, #F7EEFF 0%, #C9B8FF 45%, #8E78FF 100%)",
+      "titleLine1Stroke": "rgba(255,255,255,.18)",
+      "titleLine1Shadow": "rgba(29,22,62,.72)",
+      "titleLine2Gradient": "linear-gradient(105deg, #FFF3B0 0%, #FFD96A 45%, #F5A93B 100%)",
+      "titleLine2Stroke": "rgba(255,237,180,.26)",
+      "titleLine2Shadow": "rgba(79,51,14,.72)"
+    },
+    {
+      "id": "ink-teal",
+      "label": "墨青暗夜",
+      "pattern": "rings",
+      "base": "radial-gradient(circle at 78% 12%, rgba(45,212,191,.16), transparent 32%), radial-gradient(circle at 12% 78%, rgba(14,116,144,.20), transparent 36%), linear-gradient(160deg, #0B1B1E 0%, #060D10 55%, #0C191D 100%)",
+      "titleLine1Gradient": "linear-gradient(100deg, #EFFFFB 0%, #A7E8DC 45%, #5ED4C4 100%)",
+      "titleLine1Stroke": "rgba(210,255,244,.18)",
+      "titleLine1Shadow": "rgba(6,38,34,.72)",
+      "titleLine2Gradient": "linear-gradient(105deg, #FFF6D8 0%, #FFD97A 45%, #F2A93B 100%)",
+      "titleLine2Stroke": "rgba(255,239,196,.26)",
+      "titleLine2Shadow": "rgba(60,40,8,.72)"
+    },
+    {
+      "id": "graphite-violet",
+      "label": "石墨紫夜",
+      "pattern": "dots",
+      "base": "radial-gradient(circle at 80% 8%, rgba(147,112,219,.20), transparent 30%), radial-gradient(circle at 8% 72%, rgba(88,74,150,.20), transparent 34%), linear-gradient(150deg, #17141F 0%, #0C0A12 55%, #141021 100%)",
+      "titleLine1Gradient": "linear-gradient(100deg, #F6F1FF 0%, #CDBBF2 45%, #9F7BF0 100%)",
+      "titleLine1Stroke": "rgba(240,232,255,.20)",
+      "titleLine1Shadow": "rgba(24,14,48,.75)",
+      "titleLine2Gradient": "linear-gradient(105deg, #FFEDC9 0%, #FFC96B 45%, #F09A3E 100%)",
+      "titleLine2Stroke": "rgba(255,232,190,.26)",
+      "titleLine2Shadow": "rgba(56,30,8,.72)"
+    }
+  ]
+}

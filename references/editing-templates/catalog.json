@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "beat-photo-intro",
+      "name": "图片卡点片头",
+      "invocation": "user-request-only",
+      "suitableFor": "用户提供多张有叙事顺序的原图，最后一张有需要留白强调的原话。适合回顾、转折、思考类开场。",
+      "sound": "silent",
+      "composition": "OpeningMontage",
+      "timing": {"entry": 0.16666666666666666, "photoHold": 1, "focus": 0.4, "quoteHold": 2, "blur": 0.3333333333333333}
+    }
+  ]
+}

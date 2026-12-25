@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI 单热点旁白编辑"
+  short_description: "写自然、低 AI 味、适合用户选定 B 版音色的单主题深讲旁白"
+  default_prompt: "使用 $ai-topic-narration-editor 审核并改写本期单热点旁白，完成角度、事实、口播和去 AI 味门禁。"
+policy:
+  allow_implicit_invocation: true

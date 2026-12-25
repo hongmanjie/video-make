@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI 单热点视频制作"
+  short_description: "把一个 AI 热点做成真实证据驱动的竖屏深讲视频"
+  default_prompt: "使用 $ai-topic-video-production 从本期素材开始制作单热点 AI 深讲视频，并完成旁白、用户选定 B 版音色、证据、字幕、渲染和发布 QA。"
+policy:
+  allow_implicit_invocation: true

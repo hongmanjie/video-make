@@ -1,0 +1,18 @@
+{
+  "width": 1080,
+  "height": 1200,
+  "insetX": 36,
+  "insetY": 8,
+  "fixed": {
+    "top": 555,
+    "width": 1080,
+    "height": 810
+  },
+  "phoneSafe": {
+    "left": 76,
+    "width": 804,
+    "height": 810,
+    "feedSideCrop": 52,
+    "feedControlsLeft": 886
+  }
+}

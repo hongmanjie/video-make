@@ -1,0 +1,1 @@
+New daily-shared-v1 episodes do not use ImageGen for the cover base. Remotion renders the distinct single-topic-indigo base (starting at #0d1631) at 1080x1440, then places the two large title lines in the upper half and one or two verified real topic images or official icons below. Keep all text and real image layers out of any generated background.
