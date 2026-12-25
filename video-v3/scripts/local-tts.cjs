@@ -1,0 +1,11 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const cp=require('node:child_process');
+const root=path.resolve(__dirname,'..');
+const runtime=JSON.parse(fs.readFileSync(path.join(root,'runtime.paths.json'),'utf8'));
+const ui=process.argv.includes('--webui');
+const cmd=ui?'powershell.exe':runtime.ttsPython;
+const args=ui?['-NoProfile','-ExecutionPolicy','Bypass','-File',runtime.ttsWebuiLauncher]:['-B','-X','utf8',runtime.ttsDoctor,...process.argv.slice(2)];
+const result=cp.spawnSync(cmd,args,{cwd:root,stdio:'inherit',windowsHide:true,env:{...process.env,VOXCPM_TTS_CONFIG:runtime.ttsConfig}});
+if(result.error)throw result.error;
+process.exit(result.status??1);

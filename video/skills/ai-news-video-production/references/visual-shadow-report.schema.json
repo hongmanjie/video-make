@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "visual-shadow-report.schema.json",
+  "title": "AI news visual shadow review report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "mode",
+    "blocking",
+    "visibility",
+    "manifestSha256",
+    "status",
+    "reviewer",
+    "automation",
+    "items"
+  ],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "mode": {"const": "shadow"},
+    "blocking": {"const": false},
+    "visibility": {"const": "sealed-until-human-review"},
+    "manifestSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "status": {"enum": ["completed", "skipped", "blocked"]},
+    "createdAt": {"type": "string"},
+    "reason": {"type": "string"},
+    "reviewer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "freshContext", "forkTurns", "authorContextReceived"],
+      "properties": {
+        "type": {"enum": ["subagent", "unavailable"]},
+        "model": {"type": "string"},
+        "freshContext": {"type": "boolean"},
+        "forkTurns": {"enum": ["none", "not-applicable"]},
+        "authorContextReceived": {"const": false}
+      }
+    },
+    "automation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mayModifyAssets", "mayBlockRelease", "mayTriggerRerender"],
+      "properties": {
+        "mayModifyAssets": {"const": false},
+        "mayBlockRelease": {"const": false},
+        "mayTriggerRerender": {"const": false}
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["cueId", "verdict", "reviewedFrameIds", "checks", "issues"],
+        "properties": {
+          "cueId": {"type": "string", "minLength": 1},
+          "verdict": {"enum": ["pass", "revise", "replace", "uncertain"]},
+          "reviewedFrameIds": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "evidenceMatchesNarration",
+              "preferredSourceAppropriate",
+              "sourceIdentityVisible",
+              "keyContentReadable",
+              "translationAppropriate",
+              "cropContextSufficient",
+              "singleVisualFocus",
+              "motionEndsAtFact",
+              "annotationComplete",
+              "annotationTargetsFact",
+              "transitionOverlap"
+            ],
+            "properties": {
+              "evidenceMatchesNarration": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "preferredSourceAppropriate": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "sourceIdentityVisible": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "keyContentReadable": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "translationAppropriate": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "cropContextSufficient": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "singleVisualFocus": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "motionEndsAtFact": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "annotationComplete": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "annotationTargetsFact": {"enum": ["pass", "fail", "not-applicable", "uncertain"]},
+              "transitionOverlap": {"enum": ["pass", "fail", "not-applicable", "uncertain"]}
+            }
+          },
+          "issues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["category", "severity", "description", "frameIds", "recommendedAction"],
+              "properties": {
+                "category": {
+                  "enum": [
+                    "evidence-match",
+                    "source-choice",
+                    "source-identity",
+                    "text-readability",
+                    "translation",
+                    "crop-context",
+                    "single-focus",
+                    "scroll-target",
+                    "annotation-completeness",
+                    "annotation-target",
+                    "transition-overlap",
+                    "other"
+                  ]
+                },
+                "severity": {"enum": ["critical", "major", "minor"]},
+                "description": {"type": "string", "minLength": 1},
+                "frameIds": {"type": "array", "items": {"type": "string"}},
+                "recommendedAction": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "four-review-variants-not-promoted-to-series-default",
+  "sampleSeconds": 35.44,
+  "sampleAudioStartSeconds": 62.98,
+  "voice": "Existing user-provided MiniMax Warm Bestie WAV, unity volume and original speed",
+  "fps": 60,
+  "presets": [
+    {"id": "StudyPaperGrid", "file": "A-燕麦白-流动网格-竖屏.mp4", "tone": "paper", "texture": "grid", "layout": "portrait"},
+    {"id": "StudyPaperAscii", "file": "B-燕麦白-ASCII缓变流动-竖屏.mp4", "tone": "paper", "texture": "ascii", "layout": "portrait"},
+    {"id": "StudyMintGrid", "file": "C-v3浅绿-流动网格-竖屏.mp4", "tone": "mint", "texture": "grid", "layout": "portrait"},
+    {"id": "StudyLandscapeGrid", "file": "D-燕麦白-流动网格-横屏.mp4", "tone": "paper", "texture": "grid", "layout": "landscape"}
+  ]
+}

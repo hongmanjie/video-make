@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "policy": "discovery-only; publication timestamps and article facts still require AI research",
+  "feeds": [
+    {"name": "橘鸦文字早报", "url": "https://daily.juya.uk/rss.xml", "role": "discovery"},
+    {"name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "role": "official"},
+    {"name": "Google AI Blog", "url": "https://blog.google/technology/ai/rss/", "role": "official"},
+    {"name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "role": "official"},
+    {"name": "TestingCatalog", "url": "https://www.testingcatalog.com/rss/", "role": "original-report"},
+    {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "role": "reporting"}
+  ]
+}

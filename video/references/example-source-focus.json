@@ -1,0 +1,24 @@
+{
+  "layoutProfile": "landscape-daily-v1",
+  "visualLayout": "split",
+  "cueId": "replace-existing-parent-cue-id-if-both-are-subvisuals",
+  "sourceMedia": {
+    "asset": "assets/replace-with-actual-retained-table.png",
+    "kind": "image",
+    "contentKind": "table",
+    "sourceId": "replace-with-real-source-id",
+    "factIds": ["replace-with-real-fact-id"],
+    "captureUrl": "https://example.com/replace-with-actual-source",
+    "sourceLanguage": "zh",
+    "translation": "not-needed",
+    "whyThisFrame": "Replace this entire sourceMedia object with the real existing full media dictionary, including attribution and translation metadata."
+  },
+  "overviewId": "replace-existing-overview-shot-id",
+  "detailId": "replace-existing-detail-shot-id",
+  "crop": {"x": 120, "y": 60, "width": 760, "height": 300},
+  "outputAsset": "assets/table-complete-comparison-detail.png",
+  "reason": "Replace with the exact existing narration purpose; select a complete comparison without changing narration.",
+  "claim": "Replace with the bounded claim supported by these complete rows/columns.",
+  "preservedContext": "Replace with all retained model labels, full comparison rows/columns, units, legend and relevant conditions.",
+  "omittedContext": "Replace with exactly what the selected view excludes; retain required qualifications in the overview or enlarge the crop."
+}

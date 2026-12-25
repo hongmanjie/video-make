@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "repository": "https://github.com/dontbesilent2025/dbskill",
+  "ref": "c331c4e8893a5d19e10a7b674a5c7485ebf170a6",
+  "refType": "commit",
+  "resolvedAt": "2026-08-29T09:36:49+08:00",
+  "license": "CC BY-NC 4.0",
+  "skills": {
+    "dbs-hook": {
+      "path": "skills/dbs-hook",
+      "skillFile": "SKILL.md",
+      "skillSha256": "a7f9cf1ffe9f218d8fd91f7f2ed767fcd7294c9dbaadfbfce490e65d48329816",
+      "manifestFile": "agents/openai.yaml",
+      "manifestSha256": "6e2ef07b0ba59cd18663fdb32f52e38a6098c49a4a9c0c0270729d0e2981c9fe"
+    },
+    "dbs-ai-check": {
+      "path": "skills/dbs-ai-check",
+      "skillFile": "SKILL.md",
+      "skillSha256": "15515598528b6d98ae489cf8add3a9f797a76aafa81994f92ce6e1ff6f7f0b8b",
+      "manifestFile": "agents/openai.yaml",
+      "manifestSha256": "1fa078ab5eda8d3f91d1db38d2524e0e918ac871ca758be56fd19ee4f2bff565"
+    },
+    "dbs-resonate": {
+      "path": "skills/dbs-resonate",
+      "skillFile": "SKILL.md",
+      "skillSha256": "1ad88f527d6571754515ea4853b0628cacf513b4c822f3c13a05b12edc3b3020",
+      "manifestFile": "agents/openai.yaml",
+      "manifestSha256": "1daffcdc01da9dc9817f66520d0086b77bbffb6079325e55609ab145fcef96b4"
+    },
+    "dbs-script-flow": {
+      "path": "skills/dbs-script-flow",
+      "skillFile": "SKILL.md",
+      "skillSha256": "c0f0ac0cf78158519a9b7dc2ace8e4085e042f122e39a484da6533ea0f4e5c1e",
+      "manifestFile": "agents/openai.yaml",
+      "manifestSha256": "62e32d48829b7eddaab7005f146738acf893e88bcb438cd4c3221b409add4bbe"
+    }
+  }
+}

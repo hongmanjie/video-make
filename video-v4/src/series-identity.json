@@ -1,0 +1,13 @@
+{
+  "name": "从模型到 Agent",
+  "promise": "先理解模型，再构建可靠的Agent应用",
+  "coverPattern": "从模型到 Agent {number:02d}",
+  "openingBadgeSeconds": 0,
+  "bodyPersistentLabel": null,
+  "captionRule": "口播字幕与动画标签不重复堆叠",
+  "identityPlacement": [
+    "封面系列名与期数",
+    "发布标题前缀与合集",
+    "片尾本期收获与可复用的判断"
+  ]
+}

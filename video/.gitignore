@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+dist/
+build/
+.remotion/
+.DS_Store
+.env
+
+# Rendered media stays with its dated episode folder and is not source code.
+out/

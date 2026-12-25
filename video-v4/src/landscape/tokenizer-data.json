@@ -1,0 +1,211 @@
+{
+  "tiktokenVersion": "0.12.0",
+  "examples": {
+    "ai": {
+      "text": "人工智能",
+      "rows": [
+        {
+          "encoding": "cl100k_base",
+          "pieces": [
+            {
+              "id": 17792,
+              "hex": "E4 BA BA",
+              "text": "人"
+            },
+            {
+              "id": 49792,
+              "hex": "E5 B7 A5",
+              "text": "工"
+            },
+            {
+              "id": 45114,
+              "hex": "E6 99",
+              "text": null
+            },
+            {
+              "id": 118,
+              "hex": "BA",
+              "text": null
+            },
+            {
+              "id": 27327,
+              "hex": "E8 83 BD",
+              "text": "能"
+            }
+          ],
+          "decoded": "人工智能"
+        },
+        {
+          "encoding": "o200k_base",
+          "pieces": [
+            {
+              "id": 47243,
+              "hex": "E4 BA BA E5 B7 A5",
+              "text": "人工"
+            },
+            {
+              "id": 60319,
+              "hex": "E6 99 BA E8 83 BD",
+              "text": "智能"
+            }
+          ],
+          "decoded": "人工智能"
+        }
+      ]
+    },
+    "compact": {
+      "text": "2+2=4",
+      "rows": [
+        {
+          "encoding": "cl100k_base",
+          "pieces": [
+            {
+              "id": 17,
+              "hex": "32",
+              "text": "2"
+            },
+            {
+              "id": 10,
+              "hex": "2B",
+              "text": "+"
+            },
+            {
+              "id": 17,
+              "hex": "32",
+              "text": "2"
+            },
+            {
+              "id": 28,
+              "hex": "3D",
+              "text": "="
+            },
+            {
+              "id": 19,
+              "hex": "34",
+              "text": "4"
+            }
+          ],
+          "decoded": "2+2=4"
+        },
+        {
+          "encoding": "o200k_base",
+          "pieces": [
+            {
+              "id": 17,
+              "hex": "32",
+              "text": "2"
+            },
+            {
+              "id": 10,
+              "hex": "2B",
+              "text": "+"
+            },
+            {
+              "id": 17,
+              "hex": "32",
+              "text": "2"
+            },
+            {
+              "id": 28,
+              "hex": "3D",
+              "text": "="
+            },
+            {
+              "id": 19,
+              "hex": "34",
+              "text": "4"
+            }
+          ],
+          "decoded": "2+2=4"
+        }
+      ]
+    },
+    "spaced": {
+      "text": "2 + 2 = 4",
+      "rows": [
+        {
+          "encoding": "cl100k_base",
+          "pieces": [
+            {
+              "id": 17,
+              "hex": "32",
+              "text": "2"
+            },
+            {
+              "id": 489,
+              "hex": "20 2B",
+              "text": " +"
+            },
+            {
+              "id": 220,
+              "hex": "20",
+              "text": " "
+            },
+            {
+              "id": 17,
+              "hex": "32",
+              "text": "2"
+            },
+            {
+              "id": 284,
+              "hex": "20 3D",
+              "text": " ="
+            },
+            {
+              "id": 220,
+              "hex": "20",
+              "text": " "
+            },
+            {
+              "id": 19,
+              "hex": "34",
+              "text": "4"
+            }
+          ],
+          "decoded": "2 + 2 = 4"
+        },
+        {
+          "encoding": "o200k_base",
+          "pieces": [
+            {
+              "id": 17,
+              "hex": "32",
+              "text": "2"
+            },
+            {
+              "id": 659,
+              "hex": "20 2B",
+              "text": " +"
+            },
+            {
+              "id": 220,
+              "hex": "20",
+              "text": " "
+            },
+            {
+              "id": 17,
+              "hex": "32",
+              "text": "2"
+            },
+            {
+              "id": 314,
+              "hex": "20 3D",
+              "text": " ="
+            },
+            {
+              "id": 220,
+              "hex": "20",
+              "text": " "
+            },
+            {
+              "id": 19,
+              "hex": "34",
+              "text": "4"
+            }
+          ],
+          "decoded": "2 + 2 = 4"
+        }
+      ]
+    }
+  }
+}

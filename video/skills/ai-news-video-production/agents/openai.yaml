@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 新闻视频制作"
+  short_description: "复选热点、核验来源、自然旁白并制作竖屏 AI 新闻视频"
+  default_prompt: "使用 $ai-news-video-production 复选并追更本期热点、核验和截取真实中文证据、打磨自然旁白，使用本地 Qwen3-TTS 完整 ICL 音色克隆并通过试听与身份 QA，制作通过发布门禁的竖屏 MP4。"
+
+policy:
+  allow_implicit_invocation: true

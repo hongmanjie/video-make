@@ -1,0 +1,18 @@
+{
+  "portrait-legacy": {
+    "width": 1080, "height": 1920, "fps": 30,
+    "captionFontSize": 50, "captionTextWidth": 824, "captionSpacing": 0.35,
+    "evidenceContentWidth": 876, "evidenceContentHeight": 1100,
+    "phoneScale": 0.3333333333333333
+  },
+  "landscape-daily-v1": {
+    "width": 1920, "height": 1080, "fps": 30,
+    "contentLeft": 72, "contentWidth": 1776,
+    "storyWidth": 556, "evidenceLeft": 672, "evidenceTop": 216,
+    "evidencePadding": 12, "evidenceContentWidth": 1152, "evidenceContentHeight": 624,
+    "wideEvidenceContentWidth": 1752,
+    "captionBottom": 40, "captionFontSize": 48, "captionTextWidth": 1664, "captionSpacing": 0.35,
+    "headlineFontSize": 64, "blockTitleFontSize": 28, "blockFontSize": 34,
+    "phoneScale": 0.5
+  }
+}

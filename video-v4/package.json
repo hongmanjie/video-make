@@ -1,0 +1,39 @@
+{
+  "name": "ai-learning-video-production",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Clear AI mechanism lessons through Remotion and semantic SVG animation",
+  "dependencies": {
+    "@remotion/cli": "4.0.499",
+    "figma-squircle": "^1.1.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.499"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "preview:device": "node scripts/shot-study.cjs examples/device.json",
+    "preview:mail": "node scripts/shot-study.cjs examples/mail-route.json",
+    "preview:shots": "node scripts/shot-study.cjs examples/director.json",
+    "preview:lens": "node scripts/shot-study.cjs examples/time-lens.json",
+    "dev": "remotion studio src/index.ts --no-open --port 3044",
+    "lint": "tsc --noEmit",
+    "inspect": "node scripts/inspect-episode.cjs",
+    "lesson:check": "node scripts/lesson.cjs check",
+    "lesson:create": "node scripts/lesson.cjs create",
+    "lesson:align": "node scripts/lesson.cjs align",
+    "render:video": "node scripts/render.cjs",
+    "preview:tokenizer": "node scripts/build-tokenizer-lab.cjs && node scripts/render-tokenizer-preview.cjs",
+    "workflow:test": "node scripts/test-workflow.cjs",
+    "tts:doctor": "node scripts/local-tts.cjs",
+    "tts:webui": "node scripts/local-tts.cjs --webui",
+    "cache:clean": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/clean_production_cache.ps1 -Apply",
+    "preview:exchange": "node -e \"require('node:child_process').execFileSync(require('./runtime.paths.json').workflowPython,['-B','scripts/studio_preview.py','--exchange'],{stdio:'inherit'})\"",
+    "preview:studio": "node -e \"require('node:child_process').execFileSync(require('./runtime.paths.json').workflowPython,['-B','scripts/studio_preview.py'],{stdio:'inherit'})\""
+  }
+}

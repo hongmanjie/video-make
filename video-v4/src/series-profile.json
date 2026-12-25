@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "seriesTitle": "从模型到 Agent",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "background": "oatmeal-ascii",
+  "asciiMotion": "seekbuddy",
+  "paper": "#EFE9DC",
+  "asciiSpeed": 1.1,
+  "coverStyle": "large-series-title-and-stacked-mechanism-frames",
+  "approvedBy": "2026-11-18 user: 固定为采用燕麦白+ASCII流动（流动速度稍微慢一点）+横屏制作"
+}

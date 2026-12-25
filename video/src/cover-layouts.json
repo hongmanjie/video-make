@@ -1,0 +1,24 @@
+{
+  "defaultLandscapeProfile": "bilibili-16x9-v1",
+  "requiredFromEpisodeDate": "2026-10-13",
+  "landscapeProfiles": {
+    "bilibili-16x9-v1": {
+      "width": 1280,
+      "height": 720
+    },
+    "legacy-1146x716": {
+      "width": 1146,
+      "height": 716
+    }
+  },
+  "portrait": {
+    "width": 1080,
+    "height": 1440
+  },
+  "deliveryProfile": "bilibili-dual-v1",
+  "dualRequiredFromEpisodeDate": "2026-10-14",
+  "bilibili43": {
+    "width": 1280,
+    "height": 960
+  }
+}

@@ -1,0 +1,5 @@
+moderngl==5.13.0
+glcontext==3.3.0
+numpy>=2.0,<3
+Pillow>=11,<14
+shapely==2.1.2

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "tool-use",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+    "supports": "客户端工具：模型返回调用请求，应用执行并把结果送回；同时区分供应商执行的服务端工具。",
+    "checkedAt": "2026-10-23"
+  },
+  {
+    "id": "agents",
+    "url": "https://www.anthropic.com/research/building-effective-agents",
+    "supports": "从简单、可解释的工作流开始；区分预定义流程与由模型决定过程的 Agent。概念文章，不作为最新 SDK 用法。",
+    "checkedAt": "2026-10-23"
+  },
+  {
+    "id": "mcp",
+    "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+    "supports": "Host/client/server 与上下文交换职责；协议不替应用决定任务逻辑或权限策略。",
+    "checkedAt": "2026-10-23"
+  },
+  {
+    "id": "langgraph",
+    "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+    "supports": "状态、持久化与人工介入；先掌握模型和工具，再引入编排框架。",
+    "checkedAt": "2026-10-23"
+  },
+  {
+    "id": "llm-course",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "supports": "模型、分词和 Transformer 的系统学习参照；公开视频另设入门路径。",
+    "checkedAt": "2026-10-23"
+  },
+  {
+    "id": "llm-mechanics",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/4",
+    "supports": "自回归生成、不同Transformer架构与注意力的概念；不把所有语言模型说成同一结构。",
+    "checkedAt": "2026-10-23"
+  },
+  {
+    "id": "llava",
+    "url": "https://llava-vl.github.io/",
+    "supports": "视觉编码器与语言模型连接的代表性图文理解架构。",
+    "checkedAt": "2026-10-24"
+  },
+  {
+    "id": "latent-diffusion",
+    "url": "https://arxiv.org/abs/2112.10752",
+    "supports": "潜空间扩散、条件引导和解码的代表路径。",
+    "checkedAt": "2026-10-24"
+  },
+  {
+    "id": "flow-matching",
+    "url": "https://arxiv.org/abs/2210.02747",
+    "supports": "图像生成还可使用流匹配等路径，不把所有采样都概括为同一算法。",
+    "checkedAt": "2026-10-23"
+  },
+  {
+    "id": "lumiere",
+    "url": "https://lumiere-video.github.io/",
+    "supports": "时空生成的一种架构，说明视频需要时间联系，不声称全体模型均整段一次产生。",
+    "checkedAt": "2026-10-23"
+  },
+  {
+    "id": "clip",
+    "url": "https://arxiv.org/abs/2103.00020",
+    "supports": "图文配对监督、对比学习与零样本迁移；用于后续图文对齐课程，不将候选相对分数当绝对正确率。",
+    "checkedAt": "2026-10-24"
+  }
+]

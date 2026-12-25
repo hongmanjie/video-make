@@ -1,0 +1,29 @@
+{
+  "asset": "design-study/ascii-seekbuddy-density.bin",
+  "sourceFile": "SeekBuddy 2026-11-18 15-02-37.mp4",
+  "sourceSha256": "3e71a543522ca38552bd19ca066260ae942b32ea89fba88a44e02c16c6c484b6",
+  "sourceCrop": [
+    300,
+    45,
+    1616,
+    976
+  ],
+  "cols": 202,
+  "rows": 61,
+  "fps": 24,
+  "frames": 439,
+  "pitchX": 8,
+  "pitchY": 16,
+  "loopFrames": 384,
+  "crossfadeFrames": 54,
+  "sourceStartFrame": 0,
+  "bytes": 5409358,
+  "sha256": "3cbdaa08e7e24ac72e4ba43ea1a4bd59fca5435fbb159fbe33686bb36540eb63",
+  "visibleCellFraction": 0.7039,
+  "measuredCellContrast": {
+    "floor": 0.864,
+    "ceiling": 24.711,
+    "transientClamp": 32.12
+  },
+  "method": "Luma contrast on a fixed glyph grid. Smooth cosine continuation through the excluded UI. Fresh deterministic glyphs at playback."
+}

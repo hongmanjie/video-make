@@ -1,0 +1,41 @@
+{
+  "name": "github-project-video-production",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "GitHub project recommendations, authentic cases and source-backed mechanism animation",
+  "dependencies": {
+    "@remotion/captions": "4.0.499",
+    "@remotion/cli": "4.0.499",
+    "@remotion/fonts": "4.0.499",
+    "@remotion/media": "4.0.499",
+    "mediabunny": "^1.51.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.499"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio src/index.ts --no-open",
+    "lint": "tsc --noEmit",
+    "project:doctor": "powershell -ExecutionPolicy Bypass -File scripts/run.ps1 doctor",
+    "episode:create": "powershell -ExecutionPolicy Bypass -File scripts/run.ps1 create",
+    "narration:prepare": "powershell -ExecutionPolicy Bypass -File scripts/run.ps1 prepare",
+    "narration:lock": "powershell -ExecutionPolicy Bypass -File scripts/run.ps1 lock",
+    "voiceover:generate": "powershell -ExecutionPolicy Bypass -File scripts/run.ps1 voice",
+    "timeline:build": "powershell -ExecutionPolicy Bypass -File scripts/run.ps1 build",
+    "render:inspect": "node scripts/render.cjs inspect",
+    "render:preview": "node scripts/render.cjs preview",
+    "render:video": "node scripts/render.cjs render",
+    "render:covers": "node scripts/render.cjs covers",
+    "workflow:test": "powershell -ExecutionPolicy Bypass -File scripts/run.ps1 test",
+    "cache:clean": "powershell -ExecutionPolicy Bypass -File scripts/clean_production_cache.ps1",
+    "tts:doctor": "node scripts/local-tts.cjs",
+    "tts:webui": "node scripts/local-tts.cjs --webui"
+  }
+}

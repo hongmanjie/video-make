@@ -1,0 +1,1 @@
+export const P={paper:'#EFE9DC',surface:'#FFFEFA',ink:'#272D35',muted:'#68716F',gold:'#B58A32',goldLight:'#EBDDAD',blue:'#426FD4',blueLight:'#E4ECFF',teal:'#168D89',tealLight:'#DDF4EB',red:'#D76148',redLight:'#FCE4D7',line:'#D5D3C7',white:'#FFFFFF'};

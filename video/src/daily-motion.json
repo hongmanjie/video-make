@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sourceRevealMs": 220,
+  "sourceTransitionMs": 360,
+  "sourceSlidePixels": 36,
+  "sourceExitFraction": 0.35,
+  "markDelayMs": 240,
+  "markDrawMs": 620,
+  "chapterSweepMs": 550,
+  "gridRisePixelsPerSecond": 12,
+  "gridDotColor": "#7f9fb64d",
+  "gridDotRadius": 1.2,
+  "glowOpacity": 0.52,
+  "glowCycleMs": 24000,
+  "glowDriftPixels": 24,
+  "sourceScale": 1,
+  "note": "Slide whole image cards without clipping or scaling. Bind each change once; keep video shots, captions and source geometry stable. No decorative top progress line."
+}

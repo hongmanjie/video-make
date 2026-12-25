@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "contentLeft": 60,
+  "contentWidth": 900,
+  "evidenceTop": 390,
+  "evidenceContentWidth": 876,
+  "evidenceContentHeight": 1100,
+  "evidencePadding": 12,
+  "captionBottom": 240,
+  "captionRight": 120,
+  "coverBackground": "#d7e9fa"
+}
