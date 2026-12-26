@@ -57,3 +57,10 @@
 *.dpapi
 !/.gitignore
 !/.prettierrc
+
+!/make.cjs
+!/animations.json
+!/example.json
+!/lib/
+!/wallpaper/
+/wallpaper/background.js

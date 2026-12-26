@@ -13,11 +13,13 @@ from zipfile import ZIP_DEFLATED, ZipFile
 PROJECT = Path(__file__).resolve().parent.parent
 APPROVED = PROJECT.parent / '.migrations/video-v2-workflow/approved.json'
 APPROVED_COMMAND = 'an explicitly requested video-v2 workflow maintenance task'
-ROOT_FILES = ('AGENTS.md', 'README.md', 'START-HERE.md', 'LOCAL-TTS.md',
+ROOT_FILES = ('make.cjs', 'animations.json', 'example.json',
+              'AGENTS.md', 'README.md', 'START-HERE.md', 'LOCAL-TTS.md',
               'AI单热点深讲视频制作工作流.md', 'package.json', 'pnpm-lock.yaml',
               'pnpm-workspace.yaml', 'project.identity.json', 'runtime.paths.json',
               'remotion.config.ts', 'tsconfig.json')
-DIRECTORIES = ('scripts', 'src', 'tools', 'skills', '.codebuddy/rules',
+DIRECTORIES = ('lib', 'wallpaper', 'fx', 'shared', 'public/topic-marks',
+               'scripts', 'src', 'tools', 'skills', '.codebuddy/rules',
                'references/effects-library', 'references/editing-templates',
                'references/heya-upstream', 'references/music', 'references/sounds/editorial',
                'references/voice', 'public/fonts', 'public/branding', 'public/sounds')

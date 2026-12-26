@@ -1,0 +1,8 @@
+{
+  "workflowPython": "D:/CodexProject/tools/python/python.exe",
+  "ttsPython": "D:/CodexProject/tools/voxcpm2/python.exe",
+  "ttsConfig": "D:/CodexProject/tools/voxcpm2/production/config.json",
+  "alignmentRuntime": "D:/CodexProject/tools/alignment-runtime",
+  "whisperModelRoot": "D:/CodexProject/models/whisper",
+  "chromeExecutable": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+}

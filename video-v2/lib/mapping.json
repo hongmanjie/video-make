@@ -1,0 +1,402 @@
+{
+  "status": "video-v2 动画库 · 44 种",
+  "guidance": "只给有画面依据的关键动作加声。旁白与音乐保持原增益。每组动作最多触发一次。相邻重音建议间隔至少 1.2 秒，冲突时优先保留原句或主数值，其他静音。制作 AI 只选动画编号、重点对象和动作时刻。",
+  "timing": "用动作时刻减去 anchorSec 得到新音效起点。gain 为线性乘数，供此版混音参考。项目音效从 fx 读取。",
+  "takes": [
+    {
+      "id": "cascade",
+      "title": "卡片连落",
+      "file": "fx/cascade.wav",
+      "duration": 0.89,
+      "anchorSec": 0.1,
+      "gain": 0.145
+    },
+    {
+      "id": "turn",
+      "title": "单向翻面",
+      "file": "fx/turn.wav",
+      "duration": 0.55,
+      "anchorSec": 0.237,
+      "gain": 0.152
+    },
+    {
+      "id": "unfold",
+      "title": "柔和展开",
+      "file": "fx/unfold.wav",
+      "duration": 0.68,
+      "anchorSec": 0.273,
+      "gain": 0.212
+    },
+    {
+      "id": "rise",
+      "title": "加速上升",
+      "file": "fx/rise.wav",
+      "duration": 0.66,
+      "anchorSec": 0.427,
+      "gain": 0.267
+    },
+    {
+      "id": "dock",
+      "title": "磁吸落位",
+      "file": "fx/dock.wav",
+      "duration": 0.265,
+      "anchorSec": 0.068,
+      "gain": 0.39
+    },
+    {
+      "id": "gather",
+      "title": "颗粒聚合",
+      "file": "fx/gather.wav",
+      "duration": 0.93,
+      "anchorSec": 0.633,
+      "gain": 0.154
+    }
+  ],
+  "rules": [
+    {
+      "id": 1,
+      "animation": "机械翻牌",
+      "mode": "sound",
+      "sound": "dock",
+      "event": "末位锁定",
+      "note": "只在翻出结论数字时使用"
+    },
+    {
+      "id": 2,
+      "animation": "卡片掉落",
+      "mode": "sound",
+      "sound": "cascade",
+      "event": "首排松开",
+      "note": "整组一次，保留最后一张的轻响"
+    },
+    {
+      "id": 3,
+      "animation": "数字滚动",
+      "mode": "silent",
+      "sound": null,
+      "event": "数字滚动",
+      "note": "读数期间留白"
+    },
+    {
+      "id": 4,
+      "animation": "倍数爆发",
+      "mode": "sound",
+      "sound": "rise",
+      "event": "倍数冲高",
+      "note": "只强调核心倍数"
+    },
+    {
+      "id": 5,
+      "animation": "空间落入",
+      "mode": "sound",
+      "sound": "dock",
+      "event": "卡片停稳",
+      "note": "有明确承接面时使用"
+    },
+    {
+      "id": 6,
+      "animation": "弹性展开",
+      "mode": "sound",
+      "sound": "unfold",
+      "event": "展开最快处",
+      "note": "回弹时静音"
+    },
+    {
+      "id": 7,
+      "animation": "照片堆叠",
+      "mode": "silent",
+      "sound": null,
+      "event": "照片叠放",
+      "note": "连续出现不逐张配音"
+    },
+    {
+      "id": 8,
+      "animation": "立体翻转",
+      "mode": "sound",
+      "sound": "turn",
+      "event": "卡片侧向镜头",
+      "note": "整次翻面只响一次"
+    },
+    {
+      "id": 9,
+      "animation": "原帖展开",
+      "mode": "legacy",
+      "sound": "reference-receive",
+      "event": "附件展开",
+      "note": "原帖静态出现时留白"
+    },
+    {
+      "id": 10,
+      "animation": "回复接入",
+      "mode": "sound",
+      "sound": "dock",
+      "event": "回复贴合",
+      "note": "第一条关键回复到位"
+    },
+    {
+      "id": 11,
+      "animation": "多帖组合",
+      "mode": "silent",
+      "sound": null,
+      "event": "多帖入场",
+      "note": "保留原话阅读空间"
+    },
+    {
+      "id": 12,
+      "animation": "原句划亮",
+      "mode": "legacy",
+      "sound": "marker-pen-drag",
+      "event": "开始划线",
+      "note": "长句只划一次"
+    },
+    {
+      "id": 13,
+      "animation": "百人比例",
+      "mode": "silent",
+      "sound": null,
+      "event": "比例变化",
+      "note": "人形阵列连续点亮时留白"
+    },
+    {
+      "id": 14,
+      "animation": "动态柱状图",
+      "mode": "sound",
+      "sound": "rise",
+      "event": "主柱到顶",
+      "note": "只选被强调的一根"
+    },
+    {
+      "id": 15,
+      "animation": "曲线生长",
+      "mode": "silent",
+      "sound": null,
+      "event": "曲线延伸",
+      "note": "让旁白说完整段趋势"
+    },
+    {
+      "id": 16,
+      "animation": "数字差距",
+      "mode": "sound",
+      "sound": "dock",
+      "event": "差值锁定",
+      "note": "只强调最后结果"
+    },
+    {
+      "id": 17,
+      "animation": "递进台阶",
+      "mode": "silent",
+      "sound": null,
+      "event": "台阶递进",
+      "note": "逐层讲解时留白"
+    },
+    {
+      "id": 18,
+      "animation": "流程连接",
+      "mode": "sound",
+      "sound": "dock",
+      "event": "流程完成",
+      "note": "只在最终结果落位时使用"
+    },
+    {
+      "id": 19,
+      "animation": "树状分支",
+      "mode": "silent",
+      "sound": null,
+      "event": "树状分支",
+      "note": "避免沿节点连续发声"
+    },
+    {
+      "id": 20,
+      "animation": "循环迭代",
+      "mode": "silent",
+      "sound": null,
+      "event": "循环运行",
+      "note": "避免循环节拍"
+    },
+    {
+      "id": 21,
+      "animation": "智能体集群",
+      "mode": "silent",
+      "sound": null,
+      "event": "集群移动",
+      "note": "密集微动保持安静"
+    },
+    {
+      "id": 22,
+      "animation": "模型进化",
+      "mode": "sound",
+      "sound": "unfold",
+      "event": "新阶段展开",
+      "note": "有明确阶段切换时使用"
+    },
+    {
+      "id": 23,
+      "animation": "任务分发",
+      "mode": "silent",
+      "sound": null,
+      "event": "分发过程",
+      "note": "不对每条路径配声"
+    },
+    {
+      "id": 24,
+      "animation": "模型对决",
+      "mode": "sound",
+      "sound": "dock",
+      "event": "对比揭晓",
+      "note": "有明确结果时使用"
+    },
+    {
+      "id": 25,
+      "animation": "卡片散落",
+      "mode": "sound",
+      "sound": "cascade",
+      "event": "卡组脱离",
+      "note": "掉落和散落择一强调"
+    },
+    {
+      "id": 26,
+      "animation": "共享元素过渡",
+      "mode": "silent",
+      "sound": null,
+      "event": "元素移动",
+      "note": "连续移动保持连贯"
+    },
+    {
+      "id": 27,
+      "animation": "层叠切换",
+      "mode": "legacy",
+      "sound": "reference-page-turn",
+      "event": "整页替换",
+      "note": "同一内容层内不重复翻页"
+    },
+    {
+      "id": 28,
+      "animation": "景深推进",
+      "mode": "silent",
+      "sound": null,
+      "event": "镜头推进",
+      "note": "读证据时留白"
+    },
+    {
+      "id": 29,
+      "animation": "粒子聚合",
+      "mode": "sound",
+      "sound": "gather",
+      "event": "粒子合形",
+      "note": "只有一次聚合重音"
+    },
+    {
+      "id": 30,
+      "animation": "时间轴",
+      "mode": "silent",
+      "sound": null,
+      "event": "时间推进",
+      "note": "不逐年打点"
+    },
+    {
+      "id": 31,
+      "animation": "规模扩张",
+      "mode": "sound",
+      "sound": "rise",
+      "event": "总量到达",
+      "note": "只强调一次规模跃升"
+    },
+    {
+      "id": 32,
+      "animation": "攻防演示",
+      "mode": "silent",
+      "sound": null,
+      "event": "攻防过程",
+      "note": "避免连续碰撞音"
+    },
+    {
+      "id": 33,
+      "animation": "原句抽取",
+      "mode": "legacy",
+      "sound": "marker-pen-drag",
+      "event": "划亮原句",
+      "note": "只在有划线动作时使用"
+    },
+    {
+      "id": 34,
+      "animation": "数据重构",
+      "mode": "sound",
+      "sound": "rise",
+      "event": "主数据到达",
+      "note": "表格转图只强调一个数值"
+    },
+    {
+      "id": 35,
+      "animation": "表格拆解",
+      "mode": "sound",
+      "sound": "unfold",
+      "event": "表格展开",
+      "note": "同表后续各行留白"
+    },
+    {
+      "id": 36,
+      "animation": "坐标放大窗",
+      "mode": "silent",
+      "sound": null,
+      "event": "放大窗移动",
+      "note": "阅读坐标时留白"
+    },
+    {
+      "id": 37,
+      "animation": "关联证据展开",
+      "mode": "legacy",
+      "sound": "reference-receive",
+      "event": "关联附件打开",
+      "note": "只在首次打开附件时使用"
+    },
+    {
+      "id": 38,
+      "animation": "拆解与重组",
+      "mode": "sound",
+      "sound": "unfold",
+      "event": "分层"
+    },
+    {
+      "id": 39,
+      "animation": "扫描与数字化",
+      "mode": "silent",
+      "sound": null,
+      "event": "扫描"
+    },
+    {
+      "id": 40,
+      "animation": "数据流入流出",
+      "mode": "silent",
+      "sound": null,
+      "event": "传输"
+    },
+    {
+      "id": 41,
+      "animation": "权限拦截与放行",
+      "mode": "sound",
+      "sound": "dock",
+      "event": "放行"
+    },
+    {
+      "id": 42,
+      "animation": "数量堆积与消散",
+      "mode": "sound",
+      "sound": "gather",
+      "event": "聚合"
+    },
+    {
+      "id": 43,
+      "animation": "双方行为对照",
+      "mode": "silent",
+      "sound": null,
+      "event": "对照"
+    },
+    {
+      "id": 44,
+      "animation": "原图摘录重组",
+      "mode": "sound",
+      "sound": "unfold",
+      "event": "展开"
+    }
+  ]
+}
